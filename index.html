@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css">
+    <title>Speed Typing Test</title>
+  </head>
+  <body>
+      <h1>Check your typing skills in a minute</h1>
+      <p>Click the button below to get a random typing question.</p>
+    
+      <p id="question"></p>
+      <textarea
+        id="typing"
+        rows="4"
+        cols="50"
+        placeholder="Start typing here..."
+      ></textarea>
+      <p id="result"></p>
+
+  <p>Time: <span id="time">0</span> sec</p>
+  <p>Accuracy: <span id="accuracy">0</span>%</p>
+        <button onclick="showQuestion()">Show Question</button>
+        <script src="index.js"></script>
+  </body>
+</html>
